@@ -1,0 +1,19 @@
+# Secrets — NEVER commit
+.env
+.env.local
+*.key
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Generated test data (from lvl3)
+docs/
+storage/
+
+# OS
+.DS_Store
